@@ -1,0 +1,24 @@
+schema_version = 1
+id = "operator"
+name = "Systems Operator"
+version = "0.1.0"
+description = "System administration, infrastructure maintenance & remote operations"
+prompt_file = "prompt.md"
+workspace_bound = false
+
+[tools]
+builtin = [
+  "execute_command",
+  "read",
+  "edit_text",
+  "write_file",
+  "find_files",
+  "search_text",
+  "read_url",
+  "search_web",
+  "spawn_agent",
+]
+admit_mcp = ["*"]
+
+[permissions]
+confined = false
